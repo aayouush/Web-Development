@@ -1,0 +1,113 @@
+/* Home Page Optimized Styles */
+
+.hero-section {
+  background: linear-gradient(135deg, #e10600 0%, #15151e 100%);
+  color: white;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+}
+
+.race-card-hover {
+  transition: transform 0.2s ease-in-out, box-shadow 0.2s ease-in-out;
+}
+
+.race-card-hover:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+}
+
+.features-section {
+  background-color: #f8f9fa;
+}
+
+.cta-section {
+  background-color: #15151e;
+  color: white;
+  text-align: center;
+}
+
+.hero-button {
+  transition: transform 0.2s ease-in-out;
+}
+
+.hero-button:hover {
+  transform: translateY(-2px);
+}
+
+.feature-avatar {
+  margin: 0 auto 16px auto;
+}
+
+.testimonial-stars {
+  color: #ffd700;
+}
+
+/* Performance optimizations */
+.lazy-image {
+  transition: opacity 0.3s ease-in-out;
+}
+
+.lazy-image[data-loaded="false"] {
+  opacity: 0;
+}
+
+.lazy-image[data-loaded="true"] {
+  opacity: 1;
+}
+
+/* Responsive optimizations */
+@media (max-width: 600px) {
+  .hero-section {
+    min-height: 70vh;
+    padding: 48px 0;
+  }
+  
+  .hero-title {
+    font-size: 1.75rem;
+    line-height: 1.2;
+  }
+  
+  .hero-subtitle {
+    font-size: 1rem;
+    line-height: 1.4;
+  }
+}
+
+@media (min-width: 600px) and (max-width: 960px) {
+  .hero-section {
+    min-height: 80vh;
+    padding: 64px 0;
+  }
+  
+  .hero-title {
+    font-size: 2.5rem;
+  }
+  
+  .hero-subtitle {
+    font-size: 1.25rem;
+  }
+}
+
+@media (min-width: 960px) {
+  .hero-section {
+    min-height: 90vh;
+    padding: 80px 0;
+  }
+  
+  .hero-title {
+    font-size: 3.5rem;
+  }
+  
+  .hero-subtitle {
+    font-size: 1.5rem;
+  }
+}
+
+@media (min-width: 1280px) {
+  .hero-title {
+    font-size: 4rem;
+  }
+}

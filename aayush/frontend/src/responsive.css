@@ -1,0 +1,300 @@
+/* F1 Booking - Responsive CSS Enhancements */
+
+/* Global responsive improvements */
+* {
+  box-sizing: border-box;
+}
+
+/* Smooth scrolling for all devices */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Ensure proper viewport handling */
+body {
+  overflow-x: hidden;
+}
+
+/* Mobile-first responsive typography */
+@media (max-width: 480px) {
+  .MuiTypography-h1 {
+    font-size: 1.75rem !important;
+    line-height: 1.2 !important;
+  }
+  
+  .MuiTypography-h2 {
+    font-size: 1.5rem !important;
+    line-height: 1.3 !important;
+  }
+  
+  .MuiTypography-h3 {
+    font-size: 1.25rem !important;
+    line-height: 1.3 !important;
+  }
+  
+  .MuiTypography-h4 {
+    font-size: 1.125rem !important;
+    line-height: 1.3 !important;
+  }
+}
+
+/* Mobile table improvements */
+@media (max-width: 768px) {
+  .MuiTableContainer-root {
+    font-size: 0.8rem;
+  }
+  
+  .MuiTableCell-root {
+    padding: 8px 4px !important;
+    font-size: 0.75rem !important;
+  }
+  
+  .MuiTableCell-head {
+    font-weight: 600 !important;
+  }
+}
+
+/* Mobile dialog improvements */
+@media (max-width: 600px) {
+  .MuiDialog-paper {
+    margin: 8px !important;
+    max-width: calc(100% - 16px) !important;
+    max-height: calc(100% - 16px) !important;
+  }
+  
+  .MuiDialogContent-root {
+    padding: 16px !important;
+  }
+  
+  .MuiDialogActions-root {
+    padding: 8px 16px 16px !important;
+    flex-direction: column;
+    gap: 8px;
+  }
+  
+  .MuiDialogActions-root .MuiButton-root {
+    width: 100%;
+  }
+}
+
+/* Mobile card improvements */
+@media (max-width: 600px) {
+  .MuiCard-root {
+    margin: 0 !important;
+  }
+  
+  .MuiCardContent-root {
+    padding: 12px !important;
+  }
+  
+  .MuiCardActions-root {
+    padding: 8px 12px 12px !important;
+    flex-direction: column;
+    gap: 8px;
+  }
+  
+  .MuiCardActions-root .MuiButton-root {
+    width: 100%;
+  }
+}
+
+/* Mobile form improvements */
+@media (max-width: 600px) {
+  .MuiFormControl-root {
+    margin-bottom: 16px !important;
+  }
+  
+  .MuiInputBase-root {
+    font-size: 0.9rem !important;
+  }
+  
+  .MuiInputLabel-root {
+    font-size: 0.9rem !important;
+  }
+  
+  .MuiFormHelperText-root {
+    font-size: 0.75rem !important;
+  }
+}
+
+/* Mobile button improvements */
+@media (max-width: 600px) {
+  .MuiButton-root {
+    min-width: 120px !important;
+    font-size: 0.85rem !important;
+  }
+  
+  .MuiButton-small {
+    min-width: 80px !important;
+    font-size: 0.75rem !important;
+    padding: 6px 12px !important;
+  }
+  
+  .MuiButton-large {
+    min-width: 140px !important;
+    font-size: 0.9rem !important;
+    padding: 12px 20px !important;
+  }
+}
+
+/* Mobile stepper improvements */
+@media (max-width: 600px) {
+  .MuiStep-root {
+    padding: 0 4px !important;
+  }
+  
+  .MuiStepLabel-label {
+    font-size: 0.75rem !important;
+    margin-top: 4px !important;
+  }
+  
+  .MuiStepIcon-root {
+    width: 20px !important;
+    height: 20px !important;
+    font-size: 0.75rem !important;
+  }
+}
+
+/* Mobile chip improvements */
+@media (max-width: 600px) {
+  .MuiChip-root {
+    font-size: 0.7rem !important;
+    height: 24px !important;
+  }
+  
+  .MuiChip-small {
+    font-size: 0.65rem !important;
+    height: 20px !important;
+  }
+}
+
+/* Mobile list improvements */
+@media (max-width: 600px) {
+  .MuiListItem-root {
+    padding: 8px 0 !important;
+  }
+  
+  .MuiListItemText-primary {
+    font-size: 0.9rem !important;
+  }
+  
+  .MuiListItemText-secondary {
+    font-size: 0.75rem !important;
+  }
+}
+
+/* Mobile navigation improvements */
+@media (max-width: 960px) {
+  .MuiDrawer-paper {
+    width: 280px !important;
+  }
+}
+
+@media (max-width: 600px) {
+  .MuiDrawer-paper {
+    width: 100vw !important;
+  }
+}
+
+/* Hide scrollbars on mobile for cleaner look */
+@media (max-width: 600px) {
+  .MuiTableContainer-root::-webkit-scrollbar {
+    height: 4px;
+  }
+  
+  .MuiTableContainer-root::-webkit-scrollbar-track {
+    background: #f1f1f1;
+  }
+  
+  .MuiTableContainer-root::-webkit-scrollbar-thumb {
+    background: #c1c1c1;
+    border-radius: 2px;
+  }
+}
+
+/* Touch-friendly tap targets */
+@media (max-width: 600px) {
+  .MuiIconButton-root {
+    padding: 12px !important;
+  }
+  
+  .MuiTab-root {
+    min-height: 48px !important;
+    padding: 12px 16px !important;
+  }
+}
+
+/* Loading spinner improvements for mobile */
+@media (max-width: 600px) {
+  .MuiCircularProgress-root {
+    width: 40px !important;
+    height: 40px !important;
+  }
+}
+
+/* Mobile-specific spacing utilities */
+.mobile-hide {
+  display: block;
+}
+
+@media (max-width: 600px) {
+  .mobile-hide {
+    display: none !important;
+  }
+}
+
+.mobile-show {
+  display: none;
+}
+
+@media (max-width: 600px) {
+  .mobile-show {
+    display: block !important;
+  }
+}
+
+/* Smooth transitions for responsive elements */
+.MuiContainer-root,
+.MuiGrid-container,
+.MuiCard-root,
+.MuiPaper-root {
+  transition: all 0.2s ease-in-out;
+}
+
+/* Ensure proper aspect ratios for cards on mobile */
+@media (max-width: 600px) {
+  .MuiCardMedia-root {
+    height: 180px !important;
+  }
+}
+
+@media (min-width: 601px) and (max-width: 960px) {
+  .MuiCardMedia-root {
+    height: 200px !important;
+  }
+}
+
+/* Mobile-friendly hover states */
+@media (hover: none) {
+  .MuiButton-root:hover {
+    background-color: inherit !important;
+  }
+  
+  .MuiCard-root:hover {
+    transform: none !important;
+    box-shadow: inherit !important;
+  }
+}
+
+/* Improve readability on small screens */
+@media (max-width: 480px) {
+  .MuiTypography-body1 {
+    font-size: 0.875rem !important;
+    line-height: 1.5 !important;
+  }
+  
+  .MuiTypography-body2 {
+    font-size: 0.75rem !important;
+    line-height: 1.4 !important;
+  }
+}
